@@ -63,7 +63,7 @@ gem "pg_search", "~> 2.3", require: "pg_search"
 
 gem "blueprinter", "~> 1.2"
 
-gem "jwt", "~> 3.1"
+gem "jwt", "~> 3.2"
 
 gem "bcrypt", "~> 3.1"
 
