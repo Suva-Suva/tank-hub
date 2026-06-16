@@ -52,7 +52,7 @@ group :development, :test do
   gem "rspec_junit_formatter", "~> 0.6", require: false
 end
 
-gem "standard", "~> 1.40", require: false
+gem "standard", "~> 1.55", require: false
 gem "standard-rails", "~> 1.0", require: false
 
 gem "rack-cors", "~> 3.0"
